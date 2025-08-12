@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Optional: improve font rendering and full-height background */
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
